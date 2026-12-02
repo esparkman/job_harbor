@@ -1,3 +1,5 @@
+require "view_component"
+
 module JobHarbor
   class Engine < ::Rails::Engine
     isolate_namespace JobHarbor
