@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Earlier releases are documented in git history and GitHub releases.
 
+## Unreleased
+
+### Fixed
+
+- The engine now requires `view_component` itself. Before, a host app that did not list `view_component` in its own Gemfile failed on every dashboard page with `uninitialized constant JobHarbor::ViewComponent`. The test app no longer requires it either, so the test suite catches this.
+
 ## 0.10.1 - 2026-11-11
 
 ### Fixed
